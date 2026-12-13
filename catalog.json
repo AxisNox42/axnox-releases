@@ -91,7 +91,7 @@
                      "id":  "browser",
                      "name":  "Lepton",
                      "tagline":  "가볍고 마음대로 바꾸는 브라우저",
-                     "description":  "세로 탭 사이드바와 컴팩트 모드, 안 보는 탭 얼리기로 가볍게. 웹 엔진은 Windows에 들어 있는 Edge WebView2.",
+                     "description":  "세로 탭 사이드바와 컴팩트 모드, 안 보는 탭 얼리기로 가볍게. 웹 엔진(Chromium)을 직접 싣고 다니며, 엔진은 설치 뒤 한 번 받아요.",
                      "exe":  "lepton.exe",
                      "version":  "1.2.0",
                      "url":  "https://api.github.com/repos/AxisNox42/axnox-apps/releases/assets/872324348",
